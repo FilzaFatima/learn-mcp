@@ -1,8 +1,8 @@
 # Step 01 notes: Hello World: A Minimal Remote MCP Server on Cloudflare
 
 Live server: https://learn-mcp-step-01.fatimafilza199.workers.dev/mcp
-Route: Semester edition / On my own / FDE Hackathon   (keep one; delete the other two)
-Hours: in class ___ · at home ___ · total ___   (fill in before committing)
+Route:  FDE Hackathon  
+Hours:  at home in 4 hours 
 Defence video: not required until step 4
 
 ## What I built and how to run it
@@ -26,10 +26,11 @@ Run it from this folder: `npm install`, then `npm run dev` (local Worker at `htt
 
 ## Practice
 
-Practice: (answer the fifteen questions in this step's README.md unaided first, then write your line here, for example: Practice: 1 B, 2 D, 3 A, …)
+Practice: Practice: 1 B, 2 D, 3 A, 4 C, 5 A, 6 C, 7 B, 8 D, 9 B, 10 C, 11 D, 12 C, 13 A, 14 A, 15 D
+
 
 ## Reflection
 
-- What I learned: (write this line yourself, in your own words)
-- What was hard, and how I got past it: (write this line yourself, in your own words)
-- What I will learn next on my own: (write this line yourself, in your own words)
+- What I learned:How to build and deploy a stateless Streamable HTTP MCP server on Cloudflare Workers that instantiates a fresh McpServer per request and returns structured tool outputs with read-only annotations.
+- What was hard, and how I got past it:Getting past the initial 403 DNS rebinding check in the Workers test runtime (fixed by setting host: "localhost") and setting up my workers.dev subdomain during deployment.
+- What I will learn next on my own:How to add persistent state and more complex domain tools in Step 02, and eventually secure remote MCP servers with OAuth.
