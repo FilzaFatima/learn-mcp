@@ -1,0 +1,5 @@
+@'
+BETTER_AUTH_SECRET=PASTE-VALUE-HERE
+BETTER_AUTH_URL=http://localhost:5173
+DATABASE_URL=postgresql://user:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
+'@ | Set-Content .\.dev.vars.example -Encoding utf8
