@@ -1,0 +1,746 @@
+[33mcommit 2e73476aaba6dfcf970a181832526b1dca246dac[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;33mtag: [m[1;33mstep-05-done[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: FilzaFatima <fatimafilza199@gmail.com>
+Date:   Tue Dec 29 04:12:19 2026 +0500
+
+    step-05-done
+
+[33mcommit fca16ae2a9850c96d8ff9a2d8e49ae623f15520d[m
+Author: FilzaFatima <fatimafilza199@gmail.com>
+Date:   Mon Dec 28 03:36:11 2026 +0500
+
+    step-04-done
+
+[33mcommit 04f4795e81ebcd47340259a26b8d1f8eb9a3730a[m
+Author: FilzaFatima <fatimafilza199@gmail.com>
+Date:   Sat Dec 26 05:59:05 2026 +0500
+
+    step-3-done
+
+[33mcommit d65074a67dbeee5912d0585506646670be0733c3[m
+Author: FilzaFatima <fatimafilza199@gmail.com>
+Date:   Sat Dec 26 05:57:02 2026 +0500
+
+    step-03-done
+
+[33mcommit e4b9fd471db4166145d23855558bcff7fd4348f0[m
+Author: FilzaFatima <fatimafilza199@gmail.com>
+Date:   Wed Dec 23 04:28:48 2026 +0500
+
+    step-02-done
+
+[33mcommit ff08be738799729619f10b22104238c29d8c96cf[m
+Author: FilzaFatima <fatimafilza199@gmail.com>
+Date:   Tue Dec 22 05:34:10 2026 +0500
+
+    Complete step 01: stateless hello-world MCP server
+
+[33mcommit f3568166932888278251dc36aa35305f6b1154aa[m
+Author: FilzaFatima <fatimafilza199@gmail.com>
+Date:   Mon Dec 21 02:59:33 2026 +0500
+
+    step-00: readiness check
+
+[33mcommit 0838fcab2591f0ef40d8cb677496d42bad85a150[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Dec 18 13:39:36 2026 +0000
+
+    ranking: add Uneeza Ismail and Sunaina Ismail
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykKAcc1qLCeWDU1JH3j
+
+[33mcommit 69fcb443eb385c6a3caf890ba351bf265a04f743[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Dec 18 08:25:40 2026 +0000
+
+    Seven bootcamps, four-level verification and event-driven reading
+    
+    Add Physical AI Workers (Academy Part IV) to the shared programs section,
+    desired outcomes and ranking sources; release gate from
+    docs/agentic-app-verification.md; optional reading in steps 12 and 13.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykGGdvCEsS49p2Vcrbn
+
+[33mcommit 5e3688ba67f52bb2bb951013f6f5764eeaa69b25[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 17 03:49:37 2026 +0000
+
+    ranking: show the CCDV-F column first, after Total
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykEkGmhjVJHusUV33jz
+
+[33mcommit 6a8d1984f6d9eb97f23cd67c328f0e022d3554b3[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 17 03:47:11 2026 +0000
+
+    ranking: add CCDV-F column (Junaid 776, counted in Total) and 7 learners graded Dec 16
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykEkGmhjVJHusUV33jz
+
+[33mcommit e7aa8c07415804dec405f6f71694a350db0e7cbd[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 15 16:03:50 2026 +0500
+
+    minor update
+
+[33mcommit 13bfdb119be0e032bbd66f08c42aaec02f7f33f9[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 15 12:49:15 2026 +0500
+
+    semester edition: 15 class workspaces, weekly page, work-checker and practice-questions skills
+
+[33mcommit 217367c84e7923e1c9a18e56985da947b7f29e7c[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Dec 14 13:15:25 2026 +0000
+
+    ranking: link each bootcamp name to its repo
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykKAcc1qLCeWDU1JH3j
+
+[33mcommit eb3323860a33ebb63c43f90041f35f46330c1801[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Dec 14 13:00:31 2026 +0000
+
+    ranking: rank by total across five bootcamps; add Quratulain's Founders Academy 830
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykKAcc1qLCeWDU1JH3j
+
+[33mcommit f1c26434c56255d767c9450a8af802c9154fe5b6[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Dec 14 12:41:33 2026 +0000
+
+    ranking: list only grades of 720 or more
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykKAcc1qLCeWDU1JH3j
+
+[33mcommit 0ef16e3eed87c75cafe5ed6e5f7abfe040911055[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Dec 14 12:37:15 2026 +0000
+
+    ranking: add Syeda Hoorain Ali, Syeda Alishba Fatima, Humema Israr, Muhammad Hamza Hanif, Muhammad Huzaifa
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykKAcc1qLCeWDU1JH3j
+
+[33mcommit f180070845b6ada191f1ed814f7f4886bb2af6eb[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Dec 14 12:34:52 2026 +0000
+
+    ranking: add Noor ul ain, Abdul Qadir Memon, Laiba Imran, Muhammad Maaz, Ali Imran Malik
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykKAcc1qLCeWDU1JH3j
+
+[33mcommit b0631f17eec5d0bbf437a2b4132bb01e32ad3708[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Dec 14 10:27:01 2026 +0000
+
+    Connect the six Panaversity bootcamps into one path
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykH3haXDq68Ze3giSDq
+
+[33mcommit 32826f085c6c424db39c7f53ed36cd9303c560d1[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sun Dec 13 12:53:00 2026 +0000
+
+    ranking: add Muhammad Bin Zohaib
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykKAcc1qLCeWDU1JH3j
+
+[33mcommit d1bb6dcebf4f2623579bed00a4f8b88d1594c4f8[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sun Dec 13 11:12:33 2026 +0000
+
+    docs: add the Panaversity AI Learning Framework (PALF): Read, Build, Defend
+    
+    New docs/ai-learning-framework.md (the three stages for this program, the
+    nine reasons, labs versus a bootcamp, the class routine and what to do if
+    you can't defend your work) with Zia's three diagrams; "How you learn:
+    Read, Build, Defend" in the README and Student Guide; PALF bullet in
+    AGENTS.md. Links the book's new section, so publish the book first.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykJUU7pfH9qQVX4Cn5z
+
+[33mcommit 52b9852f59dbf747e1c5bebe913eff18fee290be[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sun Dec 13 07:43:39 2026 +0000
+
+    Make outcome as a service the big idea
+    
+    Adds "The big idea: outcome as a service" to the README and the Student
+    Guide, linking the book's new section and the keynote, with the message
+    "AI Workers are the means. Trusted outcomes are the value. Human
+    accountability is the foundation." Steps that price, sell or run work
+    unattended now link it from "Why this step matters".
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykGpPstjndeJPmUXoNV
+
+[33mcommit 3af3a89ad2f45f4e7cc0208c481c994f8c06bc7d[m[33m ([m[1;33mtag: [m[1;33mdeadline-extended[m[33m)[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sun Dec 13 03:41:52 2026 +0500
+
+    Extend FDE Hackathon deadline to Sunday 17 January 2027
+    
+    Submissions now close on Sunday 17 January 2027, 11:59 PM (PKT), instead of Sunday 13 December 2026. Updated in the README banner, SUBMITTING.md section 8 and docs/fde-hackathon.md.
+
+[33mcommit 5a2e6d0d12f623f07828861a460f5e52de404430[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Dec 12 18:26:42 2026 +0000
+
+    step-17: add Osmani's Software Factories as optional reading
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykGda1b3Zpu8DYNBqD9
+
+[33mcommit 3e96b24336652d7872755038c9b55cf695210461[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Dec 12 11:30:59 2026 +0000
+
+    Let students interview AI as the domain expert when no human expert is available
+    
+    If a student can't find a human expert, they interview AI as the domain
+    expert, verify each key claim against a primary source, record it as
+    "AI expert, verified against [source]", and have a qualified person sign
+    anything high-stakes. Cites Anthropic's December 2026 projection.
+
+[33mcommit b2f735bc5c1cb26c77128820a66d9852ac352cff[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Dec 12 07:21:03 2026 +0000
+
+    Add AI Worker Bricks (Academy Part II) to the programs table and desired outcomes
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XRCykGLAVpZebqTrLaz5ta
+
+[33mcommit 923eb7dcefcdc1662d06a89bb660a1850cffcd47[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 22:57:41 2026 +0500
+
+    README: add the three tracks to an AI workforce business
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+[33mcommit 7a5965f9022001168beecf01aa640bb9e9d94400[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 16:14:56 2026 +0000
+
+    Explain why the agent uses a CLI and clients use MCP
+    
+    - New section: build with a CLI, deliver with MCP
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+[33mcommit d72035ca675bab25663a155c49772aefa45de715[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 16:03:41 2026 +0000
+
+    Note that cf migrate keeps Wrangler's bundler
+    
+    - Guides: cf init builds with Vite; a migrated plain Worker keeps Wrangler's bundler until moved to the Vite plugin
+    - Guides: Wrangler signs in separately (npx wrangler login) for the jobs cf can't do yet
+    - Copy rules: move a migrated step to the Vite plugin and drop Wrangler
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+[33mcommit 59c61f21a89bcac80729f8b3f9d01f15e23498e8[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 15:13:57 2026 +0000
+
+    Use cf for every Cloudflare job it can do
+    
+    - Guide: table of Cloudflare jobs and their cf commands (checked in cf 1.0.0), cf cli search for the rest
+    - Hyperdrive created with cf (caching off via --body); the learner runs it because it holds a password
+    - Steps name cf commands instead of the dashboard or leaving the choice to the agent
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+[33mcommit fbb14cfb905b18ab6de6151b3f6c2edd4fc694e8[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 14:51:22 2026 +0000
+
+    Explain what cf is and when it needs the internet
+    
+    - New section: cf's three jobs (API client, build tool, local workerd runtime), with the measured install size (~280 MB)
+    - What works offline and what still needs the internet
+    - cf or the Cloudflare MCP server, with two cautions
+    - Fix: cf builds with Vite and Cloudflare's Vite plugin, not Wrangler
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+[33mcommit fd0dc02e6ba742bae6bcd9aac6c80cee42793448[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 16:21:59 2026 +0500
+
+    Switch the bootcamp to the Cloudflare CLI (cf) 1.0
+    
+    Switch the bootcamp to the Cloudflare CLI (cf) 1.0
+    
+    - Steps, prompts, practice questions and mocks use cf (cloudflare.config.ts, npx cf) instead of Wrangler
+    - New docs/cloudflare-cli-with-your-agent.md: install cf per step, let the coding agent run it, rules and learning prompts
+    - Stack table and diagrams updated; Wrangler-built steps still graded the same
+    - Explain why Neon branching matters for AI agents
+
+[33mcommit 6b33b2aaf5c73bae7896693ad1b06a265d11cddd[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 09:27:34 2026 +0500
+
+    add an ei examination board case study
+
+[33mcommit f2f3639a154246599485c6b5c56fb57420ca5e59[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 06:40:40 2026 +0500
+
+    update
+
+[33mcommit d09d7debc96c14118dcd633ce125e61ed16bba7d[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 06:21:47 2026 +0500
+
+    update
+
+[33mcommit 99ffec46aaf32ddb599de012300098819a90cd61[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 05:54:33 2026 +0500
+
+    update
+
+[33mcommit b7d80baf4a7be5e488efe385daa8f51f1f1b9f47[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 10 05:38:06 2026 +0500
+
+    update grade
+
+[33mcommit 1f315c211ccd476962246b9100ce6b915b99674b[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Dec 9 14:12:51 2026 +0500
+
+    update the ranking
+
+[33mcommit c8da7d7bbea947c19ebd6efaa3a296d368e9baca[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Dec 9 13:47:48 2026 +0500
+
+    add more mcqs in steps
+
+[33mcommit 96758e7c02fc92df087fd9e4f38b8e6339114509[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Dec 9 10:57:22 2026 +0500
+
+    practice questions: remove giveaway options and length cues; blind key check
+
+[33mcommit 1f80fe6c70a42081eb687ef6ed44f6e96b402ce6[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Dec 9 08:23:08 2026 +0500
+
+    update ranking
+
+[33mcommit ebdd452872440d3a79ce5283145968b004d13f1e[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Dec 9 07:28:21 2026 +0500
+
+    add abu bukar entry in ranking page
+
+[33mcommit d2f93d66f53fbc970b51ac9251b145836b6a5748[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 21:44:14 2026 +0500
+
+    update ranking
+
+[33mcommit c860a8b86b90236455a958fe1a44ef6790b2c4a2[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 18:24:55 2026 +0500
+
+    updating ranking
+
+[33mcommit c332d64bf6b7ca945af61518e43fdef060a4a0e5[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 18:07:18 2026 +0500
+
+    update ranking
+
+[33mcommit 3b968dc56984f9e7a611b8644560399eb92d23cb[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 17:41:43 2026 +0500
+
+    only dark image
+
+[33mcommit 286f5331c0a46d3c88e1dcb629460f7b988547af[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 17:25:41 2026 +0500
+
+    use darker image only
+
+[33mcommit 90989927a98ddb0c573494136b1b54c03df6f21f[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 17:22:32 2026 +0500
+
+    update ranking page
+
+[33mcommit 870715451aa154420a93e94a999ab1ddd0bf1d13[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 17:20:48 2026 +0500
+
+    remove unnecesssary data
+
+[33mcommit b13987b6fafa1755348c31c1170704ecf5a31c8c[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 17:18:02 2026 +0500
+
+    minor change
+
+[33mcommit 637ba9f13beb3b49afd1dbd9773c2e48ebc2627e[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 17:16:23 2026 +0500
+
+    update
+
+[33mcommit 928eecf0eda80a4b76ccef5b7cd085cc72a88228[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 17:11:05 2026 +0500
+
+    update ranking page
+
+[33mcommit 8f612565c13c946bfabb0c6e601cebeb5c556850[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 16:05:23 2026 +0500
+
+    add hero image to ranking
+
+[33mcommit 7c4ed4b113ff43e4db5c66ca3c23563d544bad89[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 14:07:05 2026 +0500
+
+    minor update ranking page
+
+[33mcommit 9da3d25bf47201967571f6080f06795eb46c538a[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 13:38:52 2026 +0500
+
+    update ranking
+
+[33mcommit c12f6df573cfe9c6a9e20e57db9bef89aa1ae1aa[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 13:03:32 2026 +0500
+
+    update ranking
+
+[33mcommit ccb75495232b7db6b930bebe04e2f441d693eb77[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 13:00:48 2026 +0500
+
+    updated ranking
+
+[33mcommit 3f248829f0c14e8ad212e9d213983d587f18fd88[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 12:56:19 2026 +0500
+
+    add ranking
+
+[33mcommit 137b0106b230eb927e4ffab36a4a15d6493371ce[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 11:14:48 2026 +0500
+
+    update becoming an fde
+
+[33mcommit 4f466985f42fb2896fa317693ad51ac11bf1cc08[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 8 10:57:45 2026 +0500
+
+    add become a fde
+
+[33mcommit 2ad72a4a9ec224dbf02d0586509a362c89fa919a[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Dec 7 14:09:05 2026 +0500
+
+    add generative ui video
+
+[33mcommit 62e9a64321dab2335fe55a93d11c6f3ce8c15c4a[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Dec 5 10:43:49 2026 +0500
+
+    add student guide
+
+[33mcommit d55d57e306ba6146d8fe45c97ac012a6f7d2c3e6[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Dec 4 12:23:24 2026 +0500
+
+    Link Part II now that it is released
+
+[33mcommit f3eb3a5caeebdb7a9ff13ca08391aeec8067153b[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Dec 4 11:46:08 2026 +0500
+
+    Add CCDV-F 1.1 exam prep: practice questions in every step, exam steps 22 to 24, Mock A and B
+
+[33mcommit 2201172e37486700dfc2f717516b3905f9df5601[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 3 16:54:08 2026 +0500
+
+    Make the Quratulain Zero-Cost AI Workflow specific to this program"
+
+[33mcommit 401d20244e4ebaaf606d3f93c28f044219573699[m
+Merge: b168d0a ad3eb75
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 3 16:38:54 2026 +0500
+
+    Merge branch 'main' of https://github.com/panaversity/learn-mcp
+
+[33mcommit b168d0a8c12216dd390211a6fd2dc902aa3ca257[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Dec 3 16:38:47 2026 +0500
+
+    add The Quratulain Zero-Cost AI Workflow
+
+[33mcommit ad3eb7530b4c15103f21af373d9f4f6b59548f62[m
+Merge: c804dee 3b66a3f
+Author: Muhammad Junaid <mr.junaidshaukat@gmail.com>
+Date:   Wed Dec 2 19:17:10 2026 +0500
+
+    Merge update agents.md and bootcamp feedback from a full run pull request #15 from panaversity/feedback/bootcamp-fixes
+
+[33mcommit 3b66a3f341b94c36bf0dae0a9257c09749af7bc6[m[33m ([m[1;31mupstream/feedback/bootcamp-fixes[m[33m)[m
+Author: Muhammad Junaid <28400845+mjunaidca@users.noreply.github.com>
+Date:   Wed Dec 2 11:59:48 2026 +0000
+
+    Security checks that can fail, and step details that mislead
+    
+    Planted RLS bugs that the data matrix can actually catch, plus a query
+    check for the one it can't; the connector role made in SQL with
+    NOBYPASSRLS; node-postgres with an error listener; a dead-letter consumer;
+    the transactional outbox; test/tenancy/ inside the existing test folder;
+    remote bindings off in tests; skill digests instead of a version field;
+    evals that don't run write tools; and a narrow lookup for the Stripe
+    webhook. The four lasting rules are stated once in AGENTS.md.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01Xrw5YTYKz99ZhZc6aLi4u3
+
+[33mcommit 71e0e11ba95658fc4942eab276b23cd061af53f8[m
+Author: Muhammad Junaid <28400845+mjunaidca@users.noreply.github.com>
+Date:   Wed Dec 2 11:59:48 2026 +0000
+
+    Client testing: what works in Claude and ChatGPT today
+    
+    Add a Claude connector once per account (one on Free), name tools in the
+    user's words because clients search them, test ChatGPT sign-in deployed,
+    let CIMD revalidation (304) through, test the company picker deployed,
+    pace rate-limit checks for clients that serialise calls, and keep upsells
+    out of a ChatGPT listing. Removes the claim that the MCP Inspector can
+    test Tasks and Events, which it can't.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01Xrw5YTYKz99ZhZc6aLi4u3
+
+[33mcommit c6202cffdf824750e0b417c8cf38ed24757cbb9d[m
+Author: Muhammad Junaid <28400845+mjunaidca@users.noreply.github.com>
+Date:   Wed Dec 2 11:59:48 2026 +0000
+
+    Packages and SDK v2: name the right packages and helpers
+    
+    The MCP SDK v2 package, the renamed Cloudflare Vitest plugin, z.object
+    schemas, Better Auth's MCP packages and the auth CLI (schema generated after
+    the plugins are chosen), Node 24.22.1, compatibility_date in UTC, and the SDK
+    helpers for skills, scopes and sealed confirmations. Each rule is stated once
+    in AGENTS.md; a step names a package only where the learner chooses it.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01Xrw5YTYKz99ZhZc6aLi4u3
+
+[33mcommit 690875275a316411e03c3fb252612d0472d78722[m
+Author: Muhammad Junaid <28400845+mjunaidca@users.noreply.github.com>
+Date:   Wed Dec 2 11:59:48 2026 +0000
+
+    Copying a step: one rule in AGENTS.md, and the free-plan D1 limit
+    
+    Each copy prompt now points to a single "Copying a step" section instead of
+    repeating it: new step number everywhere, its own KV, D1, Neon branch,
+    Hyperdrive config and queue names, no connection string in the Worker, and
+    typecheck and tests before building. Documents Cloudflare's 10-database D1
+    limit and the ways through it.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01Xrw5YTYKz99ZhZc6aLi4u3
+
+[33mcommit c804deee4cddaefaa8e4186fe18e68fcca79b25b[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Dec 2 15:07:32 2026 +0500
+
+    add achectesture is the control
+
+[33mcommit 434a9043c07ee321a533c2eeaef8ba95cc4dcdde[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Dec 2 08:41:46 2026 +0500
+
+    add take charge of your own learning and define outcomes
+
+[33mcommit e97936507c88351516de64a7afa5f1ef91c89b7e[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Tue Dec 1 18:37:40 2026 +0500
+
+    add typescript as default
+
+[33mcommit 57becaad1d7d18eb27d573487a5ff0afaa8c33aa[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Nov 30 20:45:27 2026 +0500
+
+    update for universal ai apps
+
+[33mcommit f0111454406170ba7cce4cdcc24144c8bff66b8d[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Mon Nov 30 19:31:51 2026 +0500
+
+    Add AI-Native Founders Academy guidance
+
+[33mcommit 8b901d761c99b2d3f1e6b4bc0abd272ebf1c60ac[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Nov 28 18:10:20 2026 +0500
+
+    add ai-native services
+
+[33mcommit b7dc8bbd0ef542027f9f2da8886d7ff7bf929683[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Nov 28 08:53:55 2026 +0500
+
+    add codex use in the method
+
+[33mcommit c3685e7e8b60af22393999e3aa4051cb376af0ac[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Nov 28 06:52:22 2026 +0500
+
+    minor update to method
+
+[33mcommit 6e2e5e6f581e39332d5aa0b6ac0d53f29b893d00[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Nov 28 06:47:43 2026 +0500
+
+    update the panaversity method
+
+[33mcommit 18db6154a6a84877454e0f09191698bd4c8523b9[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Sat Nov 28 06:28:06 2026 +0500
+
+    add panaversity ai method
+
+[33mcommit 1714173817e83365d2ee2b475452180c9aea621a[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 18:54:23 2026 +0500
+
+    add mcp story
+
+[33mcommit 9ead55f83ee735637c16a3f137226fb3e1c19338[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 17:37:42 2026 +0500
+
+    add announcement page
+
+[33mcommit b1b506f2f9e641e0e3d534888f760e8f0754e9f5[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 14:48:51 2026 +0500
+
+    discussing alternatives to typescript and cloudflare workers
+
+[33mcommit 2bf8f69032045d62f28536dfc2e69cbf647f0304[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 12:40:00 2026 +0500
+
+    add architectural advantage
+
+[33mcommit 063fd7ef0915ecaba7ba1744541e76d927b1bce6[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 12:30:26 2026 +0500
+
+    add panaversity stack
+
+[33mcommit dba71217badee9e5810b3b0af2b2d4d461e8b01b[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 10:56:09 2026 +0500
+
+    final update
+
+[33mcommit 33ecca2c4011b46ae88b133f244623ec81480015[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 10:54:41 2026 +0500
+
+    update form
+
+[33mcommit d9873b3d6747ce48c08cc53766cecbc1a6ed9eb8[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 10:33:19 2026 +0500
+
+    questions go in a repo issue
+
+[33mcommit 168005d33c2bc39c72e230118413c6d104c3abbf[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Fri Nov 27 10:03:39 2026 +0500
+
+    final update before announcing hackathon
+
+[33mcommit 42fde93cc3e35502ab9c2a220340c64ff892fe56[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Nov 26 16:36:15 2026 +0500
+
+    update to sync with book changes
+
+[33mcommit 1993e49102d79c11e4f378f7b3f205c184ecb7ed[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Nov 26 14:30:29 2026 +0500
+
+    added link to new claude projects
+
+[33mcommit 09b06de5991024c96230fc49bc9b7134ddeaecf1[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Nov 26 14:24:38 2026 +0500
+
+    made a para easier to read
+
+[33mcommit 04635fb97597e7853c9437dd0c019eaeaeeaf369[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Nov 26 14:16:36 2026 +0500
+
+    add ou4 git human in the loop philosophy
+
+[33mcommit 466d97a300748706c19ccae1a84aa585041cecfa[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Nov 26 13:47:44 2026 +0500
+
+    add step 00 and a single company across all steps
+
+[33mcommit 2e8840a6d5d6a5de3fde5af1e09e138c2b3ac524[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Nov 26 11:58:27 2026 +0500
+
+    add the link to cost page
+
+[33mcommit cb2e78e85ebb3a76263d1ad4eeaa9ae2d159b4ca[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Thu Nov 26 11:50:40 2026 +0500
+
+    rebranding to bootcamp and adding cost
+
+[33mcommit 43081998a047c33287b0a81cbc8998606f1ed1ac[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Nov 25 20:14:51 2026 +0500
+
+    update for 2 years of mcp
+
+[33mcommit 02468345b6960a246d25a72de495dd98b692a6a0[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Nov 25 15:44:15 2026 +0500
+
+    initial work
+
+[33mcommit a1d16663798ea532575fc2744f31c854ea6c621c[m
+Author: Zia Khan <ziaukhan@hotmail.com>
+Date:   Wed Nov 25 09:27:47 2026 +0500
+
+    Initial commit
